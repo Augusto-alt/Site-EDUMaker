@@ -1358,12 +1358,13 @@ footer {
     height: auto !important;
     margin-bottom: 10px;
     position: relative;
-    top: -30px;
+    top: 90px;
   }
 
   }
   .hero-tagline {
     font-size: clamp(1.45rem, 4.4vh, 2.2rem);
+    margin-top: 130px;
   }
   .hero-sub {
     margin: 8px 0 14px;
