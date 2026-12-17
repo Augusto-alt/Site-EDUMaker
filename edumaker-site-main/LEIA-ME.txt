@@ -1,0 +1,9 @@
+EDUMaker — como rodar (XAMPP)
+1. Copie esta pasta para htdocs e abra http://localhost/edumaker-site/
+2. Copie .env.exemplo para .env e preencha (banco PostgreSQL, MAIL_USER, MAIL_PASS e IP_HASH_KEY).
+   O MAIL_DESTINO já vem configurado como maker.eun@ifba.edu.br; se necessário, altere esse valor no .env.
+   Para MAIL_PASS, use uma Senha de app do Google (com a verificação em duas etapas ativada), não a senha normal da conta.
+3. Rode sql/schema.sql no banco (tabelas contato, visita_tecnica e demanda).
+Formulários: src/mensagem.php (RF01), src/agendar.php (RF02) e src/demanda.php (demandas).
+Os três formulários enviam e-mail para MAIL_DESTINO. Se essa variável estiver vazia ou ausente, o destino padrão será maker.eun@ifba.edu.br.
+O envio pelo Gmail exige credenciais válidas em MAIL_USER e MAIL_PASS no arquivo .env.
